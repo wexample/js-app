@@ -6,7 +6,7 @@ git:
 global:
   name: js_app
   type: app
-  version: 0.0.62
+  version: 0.0.63
 wex:
-  migration: 2
-  version: 6.0.150
+  migration: 1
+  version: 6.0.179
