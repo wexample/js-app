@@ -4,7 +4,7 @@ domains: []
 git:
   publication_strategy: main_push
 global:
-  name: js_app
+  name: js-app
   type: app
   version: 0.0.65
 wex:
