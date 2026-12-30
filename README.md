@@ -1,5 +1,5 @@
 # @wexample/js-app
 
-Version: 0.0.65
+Version: 0.0.66
 
 ## Table of Contents
